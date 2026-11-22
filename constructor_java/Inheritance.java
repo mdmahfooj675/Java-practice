@@ -76,6 +76,7 @@ public class Inheritance {
         Scanner sc = new Scanner(System.in);
 
         System.out.println("Today we are learning the Innheritance in object oriented in java...");
+        System.out.println("--------------------------------------");
 
         // example of vechiles using inheritance in object oriented in java
 
@@ -85,6 +86,9 @@ public class Inheritance {
         c.start_engine();
         c.start_ac();
         c.stop_engine();
+
+
+        System.out.println("--------------------------------------");
 
         // example of moter cycle child class
         moterCycle m = new moterCycle("splendor", "Xline", 2, "U", "soft");
