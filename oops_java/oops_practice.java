@@ -134,13 +134,6 @@ public class oops_practice {
     
     public static void main(String[] args) {
 
-
-        // ==================================================================================================================
-
-        // Design a College system containing multiple departments and students. Explain how you would organise the objects and their relationships.
-
-
-
         // ==================================================================================================================
 
         // Design a Library system containing multiple books. Each book should maintain its own title, author, ISBN and availability status.
