@@ -17,6 +17,14 @@ public class two_sum_problem2 {
         return ans;
     }
     public static void main(String[] args) {
+
+        // ==============================================================================================================
+        // two sum problem (printing the indexes)
+        // ==============================================================================================================
+
+
+        // in a given array find the pair of element that equal to the array 
+        // print the index of the pair values
         
         int[] arr = {3 , 5 , 2 , 6 , 8 , 9 , 0};
         int target = 10;
@@ -27,7 +35,7 @@ public class two_sum_problem2 {
          if (result.length == 0) {
             System.out.println("No pair found");
         } else {
-            System.out.println("Pair elements : " + result[0] + ", " + result[1]);
+            System.out.println("index of pair elements : " + result[0] + ", " + result[1]);
         }
 
     }
