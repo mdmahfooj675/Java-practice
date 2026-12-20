@@ -1,4 +1,4 @@
-package DSA_Array_practice_java;
+package DSA_Array_practice_java.basic_array_problem;
 
 public class max_min_element {
     public static void main(String[] args) {
